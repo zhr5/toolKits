@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "ChatGPT History Menu",
+  "version": "1.0.0",
+  "description": "在 ChatGPT 页面右侧显示可滚动的对话目录，点击可跳转到对应消息位置。",
+  "content_scripts": [
+    {
+      "matches": [ "*://chat.openai.com/*",
+      "*://chatgpt.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
